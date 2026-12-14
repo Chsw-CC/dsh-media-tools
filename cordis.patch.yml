@@ -1,0 +1,6 @@
+# dsh-media-tools — model-facing read_video / read_audio media reading tools.
+# One host row; the plugin registers each tool only while the host services it
+# needs are mounted (read_video: attachments + subprocess; read_audio: subprocess).
+- insert:
+    - id: dsh-media-tools
+      name: dsh-media-tools
