@@ -156,6 +156,7 @@ This plugin packages the `read_video` / `read_audio` reference implementation pr
 
 - RFC discussion (upstream): <https://github.com/deepseek-ai/deepseek-harness/discussions/15629>
 - Native audio/video request it complements: <https://github.com/deepseek-ai/deepseek-harness/discussions/15620>
+- Plugin announcement (upstream Show Your Plugins!): <https://github.com/deepseek-ai/deepseek-harness/discussions/15667>
 - Reference implementation branch (fork): <https://github.com/Chsw-CC/deepseek-harness/tree/feat/read-video-audio>
 
 If a future DSH release ships native `read_video` / `read_audio`, install that instead — this plugin then steps aside automatically.

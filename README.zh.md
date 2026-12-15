@@ -156,6 +156,7 @@ npm test           # node --test tests/*.test.mjs（真实宿主组合 + 真实 
 
 - RFC 讨论（上游）：<https://github.com/deepseek-ai/deepseek-harness/discussions/15629>
 - 互补的原生音视频输入需求：<https://github.com/deepseek-ai/deepseek-harness/discussions/15620>
+- 插件公告（上游 Show Your Plugins!）：<https://github.com/deepseek-ai/deepseek-harness/discussions/15667>
 - 参考实现分支（fork）：<https://github.com/Chsw-CC/deepseek-harness/tree/feat/read-video-audio>
 
 若未来 DSH 版本内置了 `read_video` / `read_audio`，请直接使用内置版——本插件会自动让位。
