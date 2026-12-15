@@ -160,6 +160,10 @@ npm test           # node --test tests/*.test.mjs（真实宿主组合 + 真实 
 
 若未来 DSH 版本内置了 `read_video` / `read_audio`，请直接使用内置版——本插件会自动让位。
 
+## 生态收录
+
+插件已备好社区目录 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 的收录条目：`contrib/awesome-dsh-plugin/Chsw-CC__dsh-media-tools.yml`。仓库创建满 1 天后，把该文件作为 `data/plugins/Chsw-CC__dsh-media-tools.yml` 提交 PR 即可（目录自动检查仓库年龄）。
+
 ## 许可
 
 MIT
