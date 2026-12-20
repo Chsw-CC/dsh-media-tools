@@ -163,7 +163,7 @@ npm test           # node --test tests/*.test.mjs（真实宿主组合 + 真实 
 
 ## 生态收录
 
-插件已备好社区目录 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 的收录条目：`contrib/awesome-dsh-plugin/Chsw-CC__dsh-media-tools.yml`。仓库创建满 1 天后，把该文件作为 `data/plugins/Chsw-CC__dsh-media-tools.yml` 提交 PR 即可（目录自动检查仓库年龄）。
+已收录进社区目录 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)（经 [PR #23904](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23904) 合并）；条目：`data/plugins/Chsw-CC__dsh-media-tools.yml`。该目录同时供 dshmarket 插件市场与 awesome-dsh-plugin.com 使用。条目的副本保留在 `contrib/awesome-dsh-plugin/` 供参考。
 
 ## 许可
 

@@ -163,7 +163,7 @@ If a future DSH release ships native `read_video` / `read_audio`, install that i
 
 ## Ecosystem listing
 
-The plugin is ready for the curated [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) catalog. Its entry file lives at `contrib/awesome-dsh-plugin/Chsw-CC__dsh-media-tools.yml`; submit it as `data/plugins/Chsw-CC__dsh-media-tools.yml` once the repository is at least one day old (the catalog enforces that age).
+Listed in the curated [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) catalog (merged via [PR #23904](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23904)); entry: `data/plugins/Chsw-CC__dsh-media-tools.yml`. The same catalog also feeds the dshmarket plugin market and awesome-dsh-plugin.com. A copy of the entry is kept in `contrib/awesome-dsh-plugin/` for reference.
 
 ## License
 
