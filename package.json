@@ -1,6 +1,6 @@
 {
   "name": "dsh-media-tools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Model-facing media reading for DeepSeek Harness: read_video (ffprobe metadata + ffmpeg-sampled PNG frames as durable image attachments) and read_audio (ffprobe metadata + optional configured transcript).",
   "license": "MIT",
   "type": "module",
