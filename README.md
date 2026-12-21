@@ -154,6 +154,7 @@ Source layout:
 
 This plugin packages the `read_video` / `read_audio` reference implementation proposed to upstream DSH:
 
+- npm package: <https://www.npmjs.com/package/dsh-media-tools> (latest 0.1.1; 0.1.0 carries the same code)
 - RFC discussion (upstream): <https://github.com/deepseek-ai/deepseek-harness/discussions/15629>
 - Native audio/video request it complements: <https://github.com/deepseek-ai/deepseek-harness/discussions/15620>
 - Plugin announcement (upstream Show Your Plugins!): <https://github.com/deepseek-ai/deepseek-harness/discussions/15667>

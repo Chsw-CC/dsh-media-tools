@@ -154,6 +154,7 @@ npm test           # node --test tests/*.test.mjs（真实宿主组合 + 真实 
 
 本插件把向 DSH 上游提议的 `read_video` / `read_audio` 参考实现打包为社区插件：
 
+- npm 包：<https://www.npmjs.com/package/dsh-media-tools>（最新 0.1.1；0.1.0 代码相同）
 - RFC 讨论（上游）：<https://github.com/deepseek-ai/deepseek-harness/discussions/15629>
 - 互补的原生音视频输入需求：<https://github.com/deepseek-ai/deepseek-harness/discussions/15620>
 - 插件公告（上游 Show Your Plugins!）：<https://github.com/deepseek-ai/deepseek-harness/discussions/15667>
